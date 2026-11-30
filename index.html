@@ -44,13 +44,14 @@
         <li><a href="#about">About</a></li>
         <li><a href="#delivery">How I deliver</a></li>
         <li><a href="#work">Case studies</a></li>
+        <li><a href="#writing">Writing</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ol>
     </nav>
 
     <div class="ident__foot">
-      <a class="cv" href="assets/arnab-basak-cv.pdf?v=20261104d" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6m-3-3 3 3 3-3"/></svg>Download Resume</a>
+      <a class="cv" href="assets/arnab-basak-cv.pdf?v=20261201" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 11v6m-3-3 3 3 3-3"/></svg>Download Resume</a>
       <button class="theme" type="button" data-theme-toggle aria-label="Switch to light theme" title="Switch to light theme"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
     </div>
   </header>
@@ -59,7 +60,7 @@
     <section id="about" aria-label="About">
       <p class="lede">I run engineering and product for platforms where unannounced downtime isn’t a technical event. It’s a trust event.</p>
       <p>Right now that means a state-owned bank’s digital banking platform in Bangladesh: retail internet banking for <strong>670,000+ customers</strong>, corporate banking for <strong>630+ institutional customers</strong>, a branch and back-office portal for <strong>2,700+ branch users and staff</strong>, and education fee collection for universities. I lead a <strong>20-person team</strong> across backend, frontend, mobile, QA, DBA, support and DevOps, and work closely with our internal security, SRE and operations teams. I own hiring, performance and budget, as well as the roadmap and the client relationship.</p>
-      <p>Before that I spent about seven years building systems for five regulators: the central bank, tax, insurance, telecom and microcredit. I started as an engineer and moved into management because the constraint on shipping was never the code. I still stay close to the work through requirements, PRDs, production incidents and the project’s cloud and on-premises infrastructure. I also introduced an agentic SDLC for my team and my own PM work, and I led the platform’s UK expansion project with UK stakeholders.</p>
+      <p>Before that I spent about seven years building systems for five regulators: the central bank, tax, insurance, telecom and microcredit. I started as an engineer and moved into management because the constraint on shipping was never the code. I still stay close to the work through requirements, PRDs, production incidents and the project’s servers and VMs. I also introduced an agentic SDLC for my team and my own PM work, and I led the platform’s UK expansion project with UK stakeholders.</p>
     </section>
 
     <section id="delivery">
@@ -130,23 +131,54 @@
       </ul>
     </section>
 
+    <section id="writing">
+      <h2>Writing</h2>
+      <p class="sum" style="color:var(--text-soft);max-width:62ch;margin:0 0 18px">A three-part series on making production visible on a digital banking platform with 670K+ customers: what we saw, what we missed, and what we changed.</p>
+      <ul class="work">
+        <li>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7524826205074800641/" target="_blank" rel="noopener">
+            <h3>Part 1: The database that got slower every day</h3>
+            <span class="who">LinkedIn · November 2026</span>
+            <p class="sum">A weekly cleanup job had failed for three weeks and nothing alerted us. What we found once we could see inside PostgreSQL, and the mistake I made fixing it.</p>
+            <span class="open">Read on LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7528449805916991490/" target="_blank" rel="noopener">
+            <h3>Part 2: Every VM was up, customers still timed out</h3>
+            <span class="who">LinkedIn · November 2026</span>
+            <p class="sum">Our monitoring said every VM was up while services stopped answering. Probing every service, watching partner links, and cutting alert noise.</p>
+            <span class="open">Read on LinkedIn</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7533161310763573264/" target="_blank" rel="noopener">
+            <h3>Part 3: Every dashboard was green, the app felt slow</h3>
+            <span class="who">LinkedIn · November 2026</span>
+            <p class="sum">Why we needed a log tool for 50+ services, how Grafana Alloy and Loki made one search show a payment’s whole path, and the mistake I made on the way.</p>
+            <span class="open">Read on LinkedIn</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
     <section id="experience">
       <h2>Experience</h2>
       <ol class="roles">
         <li>
           <div>
             <p class="when">2024 to present</p>
-            <h3>Senior Software Engineer (Software Engineering Manager, FinTech portfolio)</h3>
+            <h3>Lead Software Engineer (Software Engineering Manager, FinTech portfolio)</h3>
             <p class="org">Celloscope, Dhaka</p>
             <ul>
               <li>Lead engineering and product for Agrani Bank PLC’s digital banking platform, leading a 20-person team. I’ve hired 10+ engineers.</li>
-              <li>Own a contracted scope of about 150 features across retail, corporate, branch and education banking, and led the extension into corporate banking, now live for 630+ institutional customers with bulk disbursement.</li>
+              <li>Own the roadmap and backlog across retail, corporate, branch and education banking, and led the extension into corporate banking, now live for 630+ institutional customers with bulk disbursement.</li>
               <li>Led the Bangla QR integration and connected the core banking system, the BEFTN and NPSB rails, bKash and Nagad wallets, the SSLCommerz and ShurjoPay gateways, and Election Commission eKYC.</li>
               <li>Led requirements, design and on-time delivery of Standing Instructions for every customer of the bank across all branches, not only internet banking users. It automates recurring deductions such as scheme instalments and fixed-amount transfers.</li>
               <li>Led the platform’s UK expansion project, running meetings and requirement gathering with UK stakeholders to understand the market and its needs. I also sat with company management to gather requirements for the company’s UK portfolio website, shaped it around the products the UK market needed, and designed it and led its development team.</li>
               <li>Write and maintain the PRDs and project documentation for every feature and product, to agreed quality and compliance standards. Send stakeholders and the Managing Director daily updates and a weekly project and product report, and own headcount and licences. Everything I have shipped went live on time, within scope and within budget.</li>
               <li>Run Scrum with backlog refinement every two sprints, and introduced an agentic SDLC for the team and my own PM work, with human review before anything ships.</li>
-              <li>Maintain the project’s cloud infrastructure and VMs, set up its Prometheus, Grafana and Alertmanager monitoring, and tuned its PostgreSQL configuration, slow queries and security settings myself.</li>
+              <li>Maintain the project’s servers and VMs, set up its Prometheus, Grafana and Alertmanager monitoring and its Grafana Loki logging, and tuned its PostgreSQL configuration, slow queries and security settings myself.</li>
               <li>Run Agent Licensing Online, live since 2021, and UniVerge under an annual maintenance contract.</li>
             </ul>
             <ul class="tags"><li>Engineering management</li><li>Product roadmap</li><li>Scrum</li><li>Stakeholder management</li><li>Payments</li></ul>
